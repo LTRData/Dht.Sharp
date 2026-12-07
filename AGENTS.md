@@ -1,6 +1,6 @@
 # Dht.Sharp agent instructions
 
-Read [README.md](README.md), [ARCHITECTURE.md](ARCHITECTURE.md), [BUILD.md](BUILD.md) and [CONTRIBUTING.md). This is a maintained LTRData adaptation of Daniel Porrey's library for cross-platform .NET IoT.
+Read [README.md](README.md), [ARCHITECTURE.md](ARCHITECTURE.md), [BUILD.md](BUILD.md) and [CONTRIBUTING.md](CONTRIBUTING.md). This is a maintained LTRData adaptation of Daniel Porrey's library for cross-platform .NET IoT.
 
 - Preserve the single GPIO data-pin protocol and System.Device.Gpio integration; do not reintroduce Windows IoT/UWP APIs into the library.
 - Preserve high-resolution timing units, pulse detection, bounded waits, retry and minimum sampling intervals, checksum validation, signed DHT22 temperature decoding and DhtReadingResult semantics. Failed readings are not valid zero measurements.
