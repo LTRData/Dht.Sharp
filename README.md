@@ -1,5 +1,9 @@
 # Dht.Sharp
 
+**Maintenance status:** This LTRData adaptation is actively maintained and modernized for cross-platform .NET IoT applications, using System.Device.Gpio.
+
+Development guidance: [AGENTS.md](AGENTS.md), [ARCHITECTURE.md](ARCHITECTURE.md), [BUILD.md](BUILD.md), [CONTRIBUTING.md](CONTRIBUTING.md).
+
 C# library for reading DHT11 and DHT22 temperature and humidity sensors through a single GPIO data pin per sensor.
 
 This is Olof Lagerkvist's LTR Data modification of [Daniel Porrey's Dht.Sharp](https://github.com/porrey/Dht.Sharp), originally developed for Windows IoT Core on Raspberry Pi. The LTRData implementation measures GPIO pulse timing using a high-resolution performance counter (`Stopwatch`) instead of the original GPIO ChangeReader approach. The current library uses `System.Device.Gpio` and targets **.NET 8, .NET 9 and .NET 10**.
@@ -73,4 +77,4 @@ The [DHT Sample](https://github.com/LTRData/Dht.Sharp/tree/master/DHT%20Sample) 
 
 ## License and attribution
 
-The source headers specify the GNU General Public License, version 3 or later. They credit Daniel Porrey and Olof Lagerkvist; the performance-timer helpers also carry Olof Lagerkvist's copyright. See the source headers and the [GPLv3 text](https://www.gnu.org/licenses/gpl-3.0.html).
+The source headers specify the GNU General Public License, version 3 or later. They credit Daniel Porrey and Olof Lagerkvist; the performance-timer helpers also carry Olof Lagerkvist's copyright. See the source headers and the [GPLv3 text](LICENSE).
