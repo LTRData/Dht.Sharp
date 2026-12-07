@@ -12,6 +12,7 @@
   <PropertyGroup>
     <Description>Native C# library for the DHT11 and DHT22 sensors</Description>
     <Authors>Daniel M. Porrey, Olof Lagerkvist</Authors>
+    <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
     <Company>Daniel M. Porrey, Olof Lagerkvist</Company>
     <Copyright>Copyright © 2018-2026</Copyright>
     <PackageVersion>2.0.2</PackageVersion>
